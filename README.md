@@ -1,5 +1,7 @@
 # Ob-havo
 
+**[▶ Jonli demo](https://abduaziz2004.github.io/ob-havo/)**
+
 Shaharlar uchun hozirgi ob-havo va 7 kunlik prognoz.
 
 - O'zbekistonning 15 ta shahri tayyor, boshqa shaharlar nomi bo'yicha qidiriladi
