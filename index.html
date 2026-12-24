@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ob-havo</title>
+<meta name="description" content="Shaharlar uchun ob-havo va 7 kunlik prognoz">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main>
+  <form id="form">
+    <label for="city">Shahar</label>
+    <div><input id="city" list="cities" value="Farg'ona" required><button>Ko'rsatish</button></div>
+    <datalist id="cities"></datalist>
+  </form>
+  <p id="status" role="status"></p>
+  <section id="now" hidden>
+    <h1 id="place"></h1>
+    <p class="temp"><span id="icon" aria-hidden="true"></span><span id="temp"></span></p>
+    <p id="desc"></p>
+    <dl>
+      <div><dt>His qilinadi</dt><dd id="feels"></dd></div>
+      <div><dt>Namlik</dt><dd id="humidity"></dd></div>
+      <div><dt>Shamol</dt><dd id="wind"></dd></div>
+    </dl>
+    <h2>7 kunlik prognoz</h2>
+    <ol id="days"></ol>
+  </section>
+  <footer>Ma'lumot: <a href="https://open-meteo.com/">Open-Meteo</a></footer>
+</main>
+<script src="js/weather.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
